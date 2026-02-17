@@ -2,8 +2,8 @@ def greet():
     return "Hello! Welcome to GitHub."
 
 
-def add_numbers(a, c):
-    return a + c
+def add_numbers(a, d):
+    return a + d
 
 
 def main():
